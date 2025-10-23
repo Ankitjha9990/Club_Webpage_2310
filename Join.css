@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #1a1a1a; 
+  color: white;
+}
+
+.container {
+  display: flex;
+  width: 80%;
+  max-width: 900px;
+  margin: 50px auto;
+  background-color: #2f2f2f;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Left side - form */
+.form-box {
+  width: 50%;
+  padding: 40px;
+}
+
+.form-box h2 {
+  color: #FFD700;
+  font-size: 28px;
+}
+
+.form-box p {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid #2c2c2c;
+  border-radius: 5px;
+  background-color: #2f2f2f;
+  color: white;
+}
+
+button {
+  width: 95%;
+  padding: 10px;
+  background-color: #FFD700;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e6c200;
+}
+
+.image-box {
+  width: 70%;
+  background-color: #2f2f2f;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-top-left-radius: 2%;
+  border-bottom-left-radius: 2%;
+}
+
